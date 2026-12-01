@@ -6,10 +6,19 @@
             "/static/css/*"
         ]
     },
+    "routes": [
+        {
+            "route": "/slides-service-worker.js",
+            "headers": {
+                "Cache-Control": "no-cache"
+            }
+        }
+    ],
     "platform": {
-        "apiRuntime": "node:20"
+        "apiRuntime": "node:24"
     },
     "globalHeaders": {
-        "Permissions-Policy": "autoplay=()"
+        "Permissions-Policy": "autoplay=()",
+        "Cache-Control": "public, max-age=604800, immutable"
     }
 }
